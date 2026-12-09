@@ -1,89 +1,69 @@
-<div align="center">
+<a href="https://birajthapa.com"><img src="assets/banner.png" alt="Biraj Thapa. Data analytics, machine learning and AI. birajthapa.com" width="100%"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=180&section=header&text=Biraj%20Thapa&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Machine%20Learning%20%C3%97%20Cybersecurity%20%C3%97%20Finance&descSize=18&descAlignY=55" width="100%"/>
+### Hi, I'm Biraj.
 
-<a href="https://github.com/birajthapa007">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=ML+%2B+Security+Researcher;Building+AI+for+Constrained+Systems;A;CyberStorm+2023+Winner" alt="Typing SVG"/>
-</a>
+I work where computer science meets analytics. I analyze data, build machine learning and AI models, and write the software that puts them to use. I have a degree in computer science and I'm doing a master's in business analytics at the University of North Texas. I'm open to roles in data analytics, machine learning and AI.
 
-<br/>
+[Website](https://birajthapa.com) · [Resume](https://birajthapa.com/resume) · [LinkedIn](https://www.linkedin.com/in/hire-biraj-thapa) · [Email](mailto:biraj.thapa2023@gmail.com)
 
-<a href="https://www.linkedin.com/in/biraj-thapa-b718b6227"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:biraj.thapa2023@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/birajthapa007"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<br>
 
-</div>
+## Work
 
-## 🧑‍💻 About Me
+### Analytics
 
-Graduate student at the **University of North Texas**, with a **B.S. in Computer Science (Cybersecurity Concentration)** from **Louisiana Tech University**, where I worked as a research and teaching assistant.
+**[ProfitPulse](https://profitpulse-intelligence-biraj.biraj-thapa2023.chatgpt.site)**. Sales, profit and customer analytics for business decisions, with views for products, customers and what-if decisions. Every number traces back to the calculation and data behind it.
 
-I build systems at the intersection of **machine learning, security, and constrained computing** — models that run where resources are scarce, and tools that detect when things go wrong.
+**[Payvera](https://payvera-one.vercel.app)**. Payroll review and cost analysis, with U.S. federal and California withholding calculations and a built-in assistant that answers questions about a pay run.
 
-- 📄 **Currently:** finishing a first-author working paper — **OrbitML**, fault-tolerant ML inference for satellites
-- 🏆 **CyberStorm 2023 Winner** — real-time cyber defense competition
-- 📍 Dallas–Fort Worth, TX
+**FinBrains**. A financial analysis app that puts LLM document analysis next to market data dashboards. <sub>TypeScript, React, Node.js</sub>
 
-## 🛠️ Tech Stack
+**LedgerAI**. Revenue tracking, benchmarking and scenario planning for a business, with forecasts of where the numbers are heading. <sub>Next.js, Claude API</sub>
 
-<div align="center">
+**InspectIQ**. Restaurant inspection analytics for Dallas–Fort Worth: dashboards, a model that predicts risk, and a route plan for inspectors. <sub>Dashboards, predictive models</sub>
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+**ACS 2024 Wage Analysis**. A regression study of 12,000 American Community Survey records on how education, experience and gender relate to hourly wages. <sub>Python, regression</sub>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/🤗%20Transformers-FFD21E?style=flat-square&logoColor=black)
+**Spotify Hits Prediction**. What sets Billboard Hot 100 hits apart, from audio features and lyrics. <sub>Python, machine learning</sub>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+### Software and ML
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logoColor=white)
-![YARA](https://img.shields.io/badge/YARA-0A0A0A?style=flat-square&logoColor=white)
+**[CivicOS AI](https://civicos-web-0b53.onrender.com)**. An operating platform for city government: permits, zoning, finance, licensing, records, public works and inspections, connected through shared records. <sub>Next.js, FastAPI, PostgreSQL</sub>
 
-</div>
+**[Sweep Text](https://sweeptext.app)**. Messaging between customers and businesses. One codebase runs as the website and the Android and iPhone apps. <sub>Node.js, WebSocket, SQLite, Capacitor</sub>
 
-## 🔬 Research
+**[Pocket Pay](https://github.com/birajthapa007/pocket-pay-wallet)**. A mobile wallet with QR payments and virtual cards. The balance is always added up from an append-only ledger. <sub>React, TypeScript, Supabase</sub>
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| 🛰️ **[OrbitML](https://github.com/birajthapa007/OrbitML)** | First-author working paper: keeping ML models running reliably on satellites, where radiation and hardware faults corrupt computation. Includes an open-source fault-injection simulator. *In preparation for arXiv (cs.DC, cs.LG).* | Python, PyTorch |
-| 🥽 **Meta Quest 2 Security** *(2024)* | Completed research on how Android app permissions can be misused inside VR headsets; built test apps demonstrating risks and mitigations. | Unity, Oculus SDK |
+**Matri**. An assistant that understands Nepali and runs on an ordinary phone: BERT fine-tuned to 90% intent accuracy, then compressed to fit. <sub>Python, PyTorch</sub>
 
-## 📂 Projects
+**OrbitML**. My research paper in preparation: keeping neural networks correct when radiation flips bits in a satellite's memory. <sub>Python, PyTorch</sub>
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| 💹 **[FinBrains](https://github.com/birajthapa007/FinBrains)** | Full-stack financial analysis platform — LLM-based document analysis + market data dashboards | TypeScript, React, Node.js |
-| 🗣️ **[Matri](https://github.com/birajthapa007/Matri)** | Nepali-language AI assistant — fine-tuned BERT models (90% intent accuracy), compressed for on-device use on ordinary smartphones | Python, PyTorch |
-| 🖥️ **[ChipMind](https://github.com/birajthapa007/ChipMind)** | Monitors GPU sensor streams and flags anomalies with ML; estimates hardware degradation before failure | Python, scikit-learn |
-| ⚡ **[NeuralGrid](https://github.com/birajthapa007/NeuralGrid)** | Console for monitoring distributed ML workloads — job status, utilization, scheduling | TypeScript, React |
-| ☢️ **[RadShield](https://github.com/birajthapa007/RadShield)** | Predicts radiation damage to satellite electronics using public NOAA space weather data | Python, scikit-learn |
-| 🔍 **[SIEM System](https://github.com/birajthapa007/SIEM)** | Real-time log analysis — flags suspicious activity and correlates events to spot attack patterns | Python, SQLite |
-| 🧠 **[Malware Scanner](https://github.com/birajthapa007/Malware_Scanner)** | Multithreaded file scanner with real-time signature updates — 50% faster via concurrency | Python, YARA |
-| 💬 **[Spectergram](https://github.com/birajthapa007/Spectergram)** | Zero-persistence chat — messages exist only while both users are online, no server-side storage | React, Azure Functions |
+### Security
 
+**[SIEM](https://github.com/birajthapa007/SIEM)**. Security monitoring in plain Python. Reads logs as they are written, groups events into attacks and can block the attacker. <sub>Python, SQLite</sub>
 
-## 🏆 Achievements
+**[MalDet](https://github.com/birajthapa007/MalDet)**. A malware scanner with five detectors, one risk score and a quarantine that can be undone. <sub>Python</sub>
 
-- 🏆 **Winner — CyberStorm 2023**, Louisiana Tech University (real-time cyber defense)
-- 📄 First-author working paper in preparation — **OrbitML**
+<br>
 
-<div align="center">
+## Tools
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,100:1a1a2e&height=100&section=footer" width="100%"/>
+| | |
+|:--|:--|
+| **Analytics** | Python (pandas, NumPy), SQL, Excel, Power BI, R, regression, forecasting, statistical modeling |
+| **Machine learning** | scikit-learn, PyTorch, TensorFlow, NLP and transformer fine-tuning, model compression |
+| **Software** | TypeScript, JavaScript, C/C++, Java, Bash, React, Next.js, Node.js, FastAPI |
+| **Data and cloud** | PostgreSQL, SQLite, Supabase, Azure, Docker, Git, Linux |
 
-</div>
+<br>
+
+## Background
+
+M.S. Business Analytics, finance concentration, University of North Texas (expected 2028)<br>
+B.S. Computer Science, cybersecurity concentration, Louisiana Tech University (2024)<br>
+Instructional assistant at UNT · Freelance web developer · Former research and teaching assistant at Louisiana Tech<br>
+Winner of CyberStorm 2023, Louisiana Tech's real-time cyber defense competition
+
+<br>
+
+<sub>More at <a href="https://birajthapa.com">birajthapa.com</a></sub>
